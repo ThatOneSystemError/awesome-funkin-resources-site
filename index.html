@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#13142d" />
+    <title>Funkin' Library</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23d7ef54%22/><circle cx=%2232%22 cy=%2232%22 r=%2216%22 fill=%22%2317142f%22/></svg>" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Funkin' Library home">
+        <img src="./assets/FNF-Logo.svg" alt="" />
+        <span>Resource Library</span>
+      </a>
+
+      <nav class="nav" aria-label="Resource categories" id="nav"></nav>
+
+      <a class="source-link" href="https://github.com/FunkinCrew/awesome-funkin-resources" target="_blank" rel="noreferrer">
+        <span>Community source</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+      </a>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="Search tools, engines, guides..." autocomplete="off" />
+          <kbd>/</kbd>
+        </div>
+        <button class="random-button" id="randomButton" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 4l3 3-3 3M3 7h4c5 0 5 10 10 10h4M18 14l3 3-3 3M3 17h4c2 0 3-2 4-4"/></svg>
+          Surprise me
+        </button>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Community-curated directory</p>
+          <h1>Make something<br/><em>unforgettable.</em></h1>
+          <p class="hero-description">Tools, engines, guides, and resources for creating your own Friday Night Funkin' content.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="disc disc-back"></div>
+          <div class="disc disc-front">
+            <img src="./assets/FNF-Logo.svg" alt="" />
+          </div>
+          <div class="spark spark-one"></div>
+          <div class="spark spark-two"></div>
+        </div>
+      </section>
+
+      <section class="library">
+        <div class="library-header">
+          <div>
+            <p class="section-kicker">Browse the library</p>
+            <h2 id="sectionTitle">All resources</h2>
+          </div>
+          <span class="result-count" id="resultCount"></span>
+        </div>
+        <div class="active-filters" id="activeFilters"></div>
+        <div class="cards" id="cards"></div>
+      </section>
+    </main>
+
+    <dialog id="resourceDialog">
+      <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+      <p class="dialog-category" id="dialogCategory"></p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogDescription"></p>
+      <a id="dialogLink" href="#" target="_blank" rel="noreferrer">
+        Visit resource
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+      </a>
+    </dialog>
+
+    <script src="./resources.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
